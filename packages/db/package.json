@@ -1,0 +1,37 @@
+{
+  "name": "@repo/db",
+  "version": "1.1.0-next.1",
+  "private": true,
+  "main": "./src/index.ts",
+  "type": "module",
+  "scripts": {
+    "db:push": "drizzle-kit push",
+    "db:generate": "drizzle-kit generate",
+    "db:studio": "drizzle-kit studio",
+    "clean": "rm -rf node_modules",
+    "build": "tsup src",
+    "build-depz": "tsup src",
+    "dev": "tsup src --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./client": "./src/client.ts",
+    "./schema": "./src/schema.ts",
+    "./dist/*": "./dist/*.js",
+    "./dist/dtos": "./dist/dtos/index.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.12",
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.44.4",
+    "drizzle-zod": "^0.8.3"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.26.2"
+  },
+  "tsup": {
+    "dts": true,
+    "target": "node22"
+  }
+}

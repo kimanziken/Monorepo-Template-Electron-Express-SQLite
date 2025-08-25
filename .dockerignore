@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+*/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+*/dist/
+build/
+*/build/
+
+# Environment files (will be set via Docker)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database files (will be mounted as volume)
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Frontend specific (not needed in backend container)
+apps/frontend/
+
+# Development and testing
+.turbo/
+coverage/
+.nyc_output/
+
+# Miscellaneous
+*.tgz
+*.tar.gz
